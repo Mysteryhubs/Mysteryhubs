@@ -1,16 +1,60 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Mysteryhubs/Mysteryhubs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Привет! Я — Павел (Mystery) 👋
+### Python Backend & Telegram Mini Apps Developer
 
-Here are some ideas to get you started:
+Разрабатываю высоконагруженных Telegram-ботов, веб-приложения внутри Telegram (**Telegram Mini Apps**) и интерактивные веб-интерфейсы под ключ — от проектирования архитектуры до деплоя 24/7 в облако.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Telegram](https://shields.io)](https://t.me)
+[![Location](https://shields.io)](#)
+
+</div>
+
+---
+
+### 🛠 Технологический стек
+
+* **Backend & Async:** ![Python](https://shields.io) ![aiogram](https://shields.io) ![aiohttp](https://shields.io) `asyncio` `REST API`
+* **Frontend & WebApps:** ![HTML5](https://shields.io) ![CSS3](https://shields.io) ![JavaScript](https://shields.io) `Telegram WebApp SDK` `HTML5 Canvas` `Web Audio API`
+* **Парсинг и медиа:** `yt-dlp` `HTTP/HTTPS Redirects` `HMAC-SHA256 Auth`
+* **DevOps & Cloud:** ![Git](https://shields.io) ![Linux](https://shields.io) `Amvera Cloud` `YAML Configuration` `SSL / HTTPS`
+
+---
+
+### 🚀 Реализованные проекты (Production)
+
+#### 1. Экосистема отряда DINASTIIA (Telegram Bot + Mini App)
+> Многофункциональный комьюнити-бот и встроенное веб-приложение для игрового клана по *Mobile Legends: Bang Bang*.
+
+* **Архитектура единого процесса:** одновременная работа Telegram-бота (`aiogram 3`) и асинхронного веб-сервера (`aiohttp`) в одном облачном контейнере с постоянным хранилищем данных (`/data`).
+* **Telegram Mini App «Арена DINASTIIA»:**
+  * Криптографическая валидация сессий пользователей через `Telegram.WebApp.initData` (`HMAC-SHA256`).
+  * Игровой дашборд: фарм с таймерами кулдаунов, периодические бонусы, магазин артефактов, адвент-календарь, таблица лидеров и закрытая админ-панель для управления экономикой.
+* **Игровые механики и социальный интерактив:**
+  * Пошаговые дуэли `1x1` с редактированием сообщений в реальном времени, система синергии дуэтов, конструктор сбора команд `5x5` с динамическими inline-кнопками.
+* **Модерация и контент-пайплайны:**
+  * Ролевая модель доступа, антиспам-фильтрация ссылок и репостов, система предупреждений/мутов, обработка входов по пригласительным ссылкам (`chat_member`).
+  * Автоматическая загрузка видео без водяных знаков (`yt-dlp`) и постинг в целевые топики супергруппы.
+
+---
+
+#### 2. Интерактивный веб-экран для Smart TV «Добро пожаловать в нашу жизнь»
+> Адаптивное полноэкранное веб-приложение (16:9 / 4K) для торжественной встречи из роддома.
+
+* **Визуальные эффекты на чистом JS:** генеративная анимация звёздного неба и салюта на `HTML5 Canvas` с поддержкой управления с пульта ТВ и кликов.
+* **Синтез звука без внешних файлов:** встроенный генератор полифонической мелодии на базе `Web Audio API`.
+* **Деплой:** развёрнуто в облаке с автоматическим HTTPS-доменом и нулевыми внешними зависимостями.
+
+---
+
+### 📈 Направления развития
+
+* Перевод текущих хранилищ на **PostgreSQL + SQLAlchemy + Alembic**.
+* Проектирование микросервисов на **FastAPI** и упаковка окружений в **Docker / Docker Compose**.
+
+---
+
+### 📬 Связь со мной
+
+* **Telegram:** [@Dreamheres](https://t.me)
+* **Формат работы:** Проектная разработка под ключ / Junior+ Python Backend & Mini Apps Developer
